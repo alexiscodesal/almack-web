@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aplicaciones · Almack</title>
+  <meta name="description" content="Catálogo de aplicaciones móviles de Almack para Android e iOS.">
+  <link rel="canonical" href="https://almack.es/aplicaciones/">
+  <link rel="icon" href="/assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="/"><img src="/assets/img/logo.svg" alt="" width="34" height="34">Almack</a>
+    <nav aria-label="Principal">
+      <ul class="menu">
+        <li><a href="/aplicaciones/" aria-current="page">Aplicaciones</a></li>
+        <li><a href="/#nosotros">Quiénes somos</a></li>
+        <li><a href="/#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido" class="seccion">
+  <div class="contenedor">
+    <h1>Aplicaciones</h1>
+    <p class="intro">Estas son las aplicaciones de Almack para móviles. Iremos añadiendo aquí cada nueva app a medida que se publique.</p>
+
+    <!-- =====================================================
+         CATÁLOGO. Para añadir una app, copia un bloque
+         <article class="tarjeta tarjeta-app"> completo y cambia:
+         icono, nombre, enlace a su ficha (/nombre-app/), frase y estado.
+         Pon la más reciente primero.
+         ===================================================== -->
+    <div class="rejilla">
+
+      <article class="tarjeta tarjeta-app">
+        <div class="app-cabeza">
+          <img class="app-icono" src="/ajedrez/img/icono-192.png" alt="" width="72" height="72" loading="lazy">
+          <div>
+            <h3><a href="/ajedrez/">Ajedrez con Avellana</a></h3>
+            <span class="plataformas">Android · Educativa · Niños</span>
+          </div>
+        </div>
+        <span class="estado">Próximamente en Google Play</span>
+        <p>Aprende ajedrez con Avellana: lecciones, retos y partidas en 3D para niños.</p>
+        <a class="boton boton-primario" href="/ajedrez/" tabindex="-1" aria-hidden="true">Ver la app</a>
+      </article>
+
+    </div>
+  </div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <span>© <span id="anio">2026</span> Almack Ingeniería y Servicios, S.L.</span>
+    <ul>
+      <li><a href="/aviso-legal.html">Aviso legal</a></li>
+      <li><a href="/privacidad.html">Política de privacidad</a></li>
+      <li><a href="/cookies.html">Política de cookies</a></li>
+    </ul>
+  </div>
+</footer>
+<script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+</body>
+</html>
