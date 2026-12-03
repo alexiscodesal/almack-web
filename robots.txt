@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /apps/_plantilla/
+Sitemap: https://almack.es/sitemap.xml

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOMBRE_APP · Almack</title>
+  <meta name="description" content="Descripción de NOMBRE_APP">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://almack.es/apps/nombre-de-la-app/">
+  <link rel="icon" href="../../assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/estilos.css">
+</head>
+<body>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../"><img src="../../assets/img/logo.svg" alt="" width="34" height="34">Almack</a>
+    <nav aria-label="Principal">
+      <ul class="menu">
+        <li><a href="../../#aplicaciones">Aplicaciones</a></li>
+        <li><a href="../../#nosotros">Quiénes somos</a></li>
+        <li><a href="../../#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main class="contenedor texto">
+<!-- PLANTILLA DE FICHA DE APP
+     1. Copia la carpeta apps/_plantilla a apps/nombre-de-la-app (minúsculas, sin espacios ni tildes).
+     2. Cambia NOMBRE_APP, la descripción, el icono (icono.png, 512x512) y los enlaces a las tiendas.
+     3. Quita la línea <meta name="robots" content="noindex"> de la cabecera.
+     4. Añade la tarjeta de la app en index.html enlazando a apps/nombre-de-la-app/ -->
+<img class="app-icono" src="icono.png" alt="Icono de NOMBRE_APP" width="96" height="96" style="width:96px;height:96px;margin-bottom:16px" onerror="this.style.display='none'">
+<h1>NOMBRE_APP</h1>
+<p class="actualizado">Disponible para Android e iOS</p>
+<p>Descripción breve de la aplicación: qué hace y para quién es.</p>
+<div class="tiendas" style="margin:24px 0">
+  <a class="tienda" href="https://play.google.com/store/apps/details?id=ID_DEL_PAQUETE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 9-14 9z"/></svg>Google Play</a>
+  <a class="tienda" href="https://apps.apple.com/es/app/ID_APPLE"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5zm5 14.2a.9.9 0 1 0 0 1.8.9.9 0 0 0 0-1.8z"/></svg>App Store</a>
+</div>
+<h2>Características</h2>
+<ul>
+  <li>Característica 1</li>
+  <li>Característica 2</li>
+  <li>Característica 3</li>
+</ul>
+<h2>Soporte</h2>
+<p>¿Tienes algún problema o sugerencia? Escríbenos a <a href="mailto:contacto@almack.es?subject=Soporte%20NOMBRE_APP">contacto@almack.es</a> indicando el nombre de la app, tu modelo de móvil y la versión del sistema.</p>
+<p><a href="privacidad.html">Política de privacidad de NOMBRE_APP</a> · <a href="../../privacidad.html#eliminar-cuenta">Eliminar mi cuenta y mis datos</a></p>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <span>© <span id="anio">2026</span> Almack Ingeniería y Servicios, S.L.</span>
+    <ul>
+      <li><a href="../../aviso-legal.html">Aviso legal</a></li>
+      <li><a href="../../privacidad.html">Política de privacidad</a></li>
+      <li><a href="../../cookies.html">Política de cookies</a></li>
+    </ul>
+  </div>
+</footer>
+<script>document.getElementById('anio').textContent = new Date().getFullYear();</script>
+</body>
+</html>
