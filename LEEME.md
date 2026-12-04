@@ -8,6 +8,7 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - `aplicaciones/`: catálogo de apps (una tarjeta por app).
 - `ajedrez/`: ficha de «Ajedrez con Avellana» (`index.html`), sus imágenes (`img/`) y sus páginas legales.
 - `chispalandia/`: ficha de «Chispalandia» (`index.html`), sus estilos propios (`chispalandia.css`, todo con el prefijo `.chispa`), sus imágenes (`img/`) y sus páginas legales.
+- `jornada-fiscal/`: ficha de «Jornada Fiscal» (`index.html`), sus estilos propios (`jornada-fiscal.css`, todo bajo `.tema-jornada`), sus imágenes (`img/`) y sus páginas legales.
 - `app-ads.txt`: verificación de AdMob, en la raíz. Vale para todas las apps de la misma cuenta de AdMob.
 - `apps/_plantilla/`: plantilla antigua de ficha de app + política de privacidad.
 - `assets/`: estilos (`css/estilos.css`) y logo (`img/logo.svg`).
@@ -38,6 +39,20 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Las páginas no llevan scripts ni cookies (app infantil del programa Familias): no añadir analítica ni contenidos de terceros.
 - Cuando la app esté publicada en Google Play (`com.chispalandia.juegos`): en `chispalandia/index.html` cambia
   `<p class="chispa-estado">Próximamente en Google Play</p>` por la insignia oficial, como en Ajedrez, y cambia el estado de las tarjetas.
+
+## Jornada Fiscal
+- Las rutas `jornada-fiscal/`, `privacidad.html`, `condiciones.html`, `aviso-legal.html` y `licencias.html` están dadas
+  a la app (`es.jornadafiscal.app`), a Google Play y a AdMob: **no cambiarlas de sitio**. La dirección de la política de
+  privacidad que va en Play Console es `https://almack.es/jornada-fiscal/privacidad.html`.
+- El contenido de cada página (entre los comentarios «CONTENIDO» y «/CONTENIDO») y `jornada-fiscal.css` los genera el
+  proyecto de la app (`node gen_web.js ruta/a/jornada-fiscal`); los textos legales son los mismos que lleva la app:
+  no editarlos aquí. Si cambian, se regenera y se sustituye.
+- Las capturas de `img/` son de la app con datos de ejemplo y un mapa dibujado; se pueden cambiar por capturas hechas
+  en un móvil (1080 × 1920 y su versión de 540 × 960, en WebP, con los mismos nombres).
+- Usa la misma cuenta de AdMob que las otras apps: `app-ads.txt` no cambia.
+- Cuando la app esté publicada en Google Play: en `jornada-fiscal/index.html` borra el `<span class="proximamente">`
+  y quita `hidden` del enlace de la insignia oficial. Cambia también «Próximamente en Google Play» en las dos tarjetas
+  (`aplicaciones/index.html` e `index.html`).
 
 ## Pendiente de confirmar
 - Correo de contacto: contacto@almack.es (comprobar que existe en Arsys).
