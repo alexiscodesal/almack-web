@@ -7,6 +7,7 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - `aviso-legal.html`, `privacidad.html`, `cookies.html`: textos legales (LSSI y RGPD).
 - `aplicaciones/`: catálogo de apps (una tarjeta por app).
 - `ajedrez/`: ficha de «Ajedrez con Avellana» (`index.html`), sus imágenes (`img/`) y sus páginas legales.
+- `chispalandia/`: ficha de «Chispalandia» (`index.html`), sus estilos propios (`chispalandia.css`, todo con el prefijo `.chispa`), sus imágenes (`img/`) y sus páginas legales.
 - `app-ads.txt`: verificación de AdMob, en la raíz. Vale para todas las apps de la misma cuenta de AdMob.
 - `apps/_plantilla/`: plantilla antigua de ficha de app + política de privacidad.
 - `assets/`: estilos (`css/estilos.css`) y logo (`img/logo.svg`).
@@ -27,6 +28,16 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Cuando la app esté publicada en Google Play: en `ajedrez/index.html` borra el `<span class="proximamente">`
   y quita `hidden` del enlace de la insignia oficial. Cambia también «Próximamente en Google Play» en las tarjetas.
 - Letra Fredoka (licencia OFL) alojada en `assets/fonts/`, sin cargar nada de Google Fonts.
+
+## Chispalandia
+- Las rutas `chispalandia/`, `privacidad.html`, `condiciones.html`, `aviso-legal.html` y `licencias.html` están dadas
+  a la app, a Google Play y a AdMob: **no cambiarlas de sitio**.
+- El contenido de cada página (entre los comentarios «CONTENIDO» y «/CONTENIDO») lo genera el proyecto de
+  Chispalandia (`herramientas/web_almack.py`) y los textos legales son los mismos que lleva la app: no editarlos aquí.
+  Si cambian, se regenera el paquete y se sustituye solo esa parte; la cabecera y el pie son los de la web.
+- Las páginas no llevan scripts ni cookies (app infantil del programa Familias): no añadir analítica ni contenidos de terceros.
+- Cuando la app esté publicada en Google Play (`com.chispalandia.juegos`): en `chispalandia/index.html` cambia
+  `<p class="chispa-estado">Próximamente en Google Play</p>` por la insignia oficial, como en Ajedrez, y cambia el estado de las tarjetas.
 
 ## Pendiente de confirmar
 - Correo de contacto: contacto@almack.es (comprobar que existe en Arsys).
