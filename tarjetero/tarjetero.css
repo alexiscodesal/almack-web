@@ -1,0 +1,26 @@
+/* Tarjetero en almack.es: los colores de la app (verde y amarillo) para los bloques comunes de las fichas
+   (.app-portada, .lista-check, .familias…). El resto lo pone /assets/css/estilos.css */
+.tema-tarjetero {
+  --musgo: #1d6650;    /* verde de la app */
+  --bellota: #14513f;  /* verde oscuro */
+  --hoja: #f2d75a;     /* amarillo de la marca del icono */
+  --primario: #1d6650; --primario-oscuro: #14513f; --acento: #f2d75a;
+}
+@media (prefers-color-scheme: dark) {
+  .tema-tarjetero { --primario: #5cc29f; --primario-oscuro: #7fd3b5; }
+}
+.tema-tarjetero h1, .tema-tarjetero h2 { font-family: Georgia, "Noto Serif", "Times New Roman", serif; }
+.tema-tarjetero .boton-primario, .tema-tarjetero .boton-primario:hover { color: #fff; }
+.tema-tarjetero .app-portada::after {
+  background: linear-gradient(90deg, rgba(11,42,33,.92) 0%, rgba(14,53,41,.72) 45%, rgba(14,53,41,.12) 85%);
+}
+.tema-tarjetero .lista-check li::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314513f' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+}
+.tema-tarjetero .estado { background: color-mix(in srgb, var(--hoja) 35%, transparent); color: var(--bellota); }
+.tarjetero-pasos { counter-reset: paso; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.tarjetero-pasos li { counter-increment: paso; position: relative; padding-left: 46px; }
+.tarjetero-pasos li::before {
+  content: counter(paso); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--primario); color: #fff; font-weight: 700;
+}
