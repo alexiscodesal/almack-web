@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#173A2E">
+<title>Frutas Fusión · Jugar en el navegador · Almack</title>
+<meta name="description" content="Juega gratis a Frutas Fusión en el navegador: junta dos frutas iguales y consigue la sandía. Sin anuncios ni cookies.">
+<link rel="canonical" href="https://almack.es/frutas-fusion/jugar/">
+<link rel="icon" href="../img/icono-192.png" type="image/png">
+
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4.5" width="4" height="15" rx="1.5" fill="currentColor"/><rect x="14" y="4.5" width="4" height="15" rx="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="9" cy="10" r="2" fill="currentColor"/><path d="M4 18l5-5 4 4 3-3 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20l1-4L15.5 5.5a2.1 2.1 0 013 3L8 19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17V5l11-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="6.5" cy="17" r="2.8" fill="currentColor"/><circle cx="17.5" cy="15" r="2.8" fill="currentColor"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 5.5v13l9-6.5z" fill="currentColor"/><rect x="16" y="5.5" width="3" height="13" rx="1" fill="currentColor"/></symbol>
+    <symbol id="i-restart" viewBox="0 0 24 24"><path d="M5 12a7 7 0 107-7H9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M10 2L7 5l3 3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8a1 1 0 01-1 1h-4v-6H9v6H5a1 1 0 01-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M20 12a8 8 0 11-3-6.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M17 2v4h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L20 20" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-vol" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 9a4 4 0 010 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<div id="app">
+
+  <!-- Menú principal -->
+  <section id="scr-menu" class="screen active">
+    <div class="awning"></div>
+    <div class="menu-body">
+      <div class="menu-sign chalkboard">
+        <h1>Frutas <span class="l2">Fusión</span></h1>
+        <p class="best">Récord <b id="menu-best">0</b></p>
+      </div>
+      <div class="pile"><canvas id="menu-pile"></canvas></div>
+      <div class="menu-actions">
+        <button class="btn primary big" id="btn-play">Jugar</button>
+        <button class="btn secondary" id="btn-continue" hidden><svg><use href="#i-play"/></svg>Continuar partida</button>
+        <div class="row2">
+          <button class="btn tag" id="btn-themes">Tema</button>
+          <button class="btn tag" id="btn-options">Opciones</button>
+        </div>
+        <p class="theme-now">Jugando con el tema <b id="menu-theme">Clásico</b></p>
+        <button class="noads-link" id="btn-noads" hidden><svg><use href="#i-shield"/></svg>Quitar los anuncios</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partida -->
+  <section id="scr-game" class="screen">
+    <div class="awning slim"></div>
+    <header class="hud">
+      <div class="board chalkboard">
+        <div class="stat"><span class="lbl">Puntos</span><b id="hud-score">0</b></div>
+        <div class="stat small"><span class="lbl">Récord</span><b id="hud-best">0</b></div>
+      </div>
+      <div class="next"><span class="lbl">Siguiente</span><div class="bubble"><img id="hud-next" alt=""></div></div>
+      <button class="icon-btn" id="btn-pause" aria-label="Pausa"><svg><use href="#i-pause"/></svg></button>
+    </header>
+    <div class="play" id="play"><canvas id="cv"></canvas></div>
+    <footer class="evo" id="evo" aria-label="Orden de las frutas"></footer>
+  </section>
+
+  <!-- Temas -->
+  <section id="scr-themes" class="screen">
+    <div class="awning slim"></div>
+    <header class="bar">
+      <button class="icon-btn" data-back aria-label="Volver"><svg><use href="#i-back"/></svg></button>
+      <h2>Tema</h2>
+    </header>
+    <div class="scroll">
+      <p class="hint">Elige con qué juegas. Los temas Números, Cascos y Cocina vienen incluidos y puedes cambiarlos como los tuyos. Crea un tema propio para poner fotos de tu teléfono y tus propios sonidos.</p>
+      <div id="theme-list" class="theme-list"></div>
+      <button class="btn primary wide" id="btn-new-theme"><svg><use href="#i-plus"/></svg>Crear tema</button>
+      <div class="stack"><button class="btn ghost" id="btn-restore-presets" hidden><svg><use href="#i-restart"/></svg>Recuperar los temas incluidos</button></div>
+    </div>
+  </section>
+
+  <!-- Editor de tema -->
+  <section id="scr-editor" class="screen">
+    <div class="awning slim"></div>
+    <header class="bar">
+      <button class="icon-btn" data-back aria-label="Volver"><svg><use href="#i-back"/></svg></button>
+      <h2 id="ed-title">Tema</h2>
+      <button class="icon-btn" id="ed-rename" aria-label="Cambiar nombre"><svg><use href="#i-edit"/></svg></button>
+    </header>
+    <div class="scroll">
+      <p class="hint">Cada fila es una fruta, de la más pequeña a la más grande. Toca <b>Imagen</b> para usar una foto en su lugar y <b>Sonido</b> para cambiar lo que suena cuando se forma. El juego funciona igual: dos iguales se juntan en la siguiente.</p>
+      <ol id="ed-fruits" class="fruit-rows"></ol>
+      <div class="section-title">Más del tema</div>
+      <div id="ed-extras"></div>
+      <div class="stack">
+        <button class="btn primary wide" id="ed-use"><svg><use href="#i-check"/></svg>Jugar con este tema</button>
+        <button class="btn ghost danger" id="ed-delete"><svg><use href="#i-trash"/></svg>Borrar tema</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Opciones -->
+  <section id="scr-options" class="screen">
+    <div class="awning slim"></div>
+    <header class="bar">
+      <button class="icon-btn" data-back aria-label="Volver"><svg><use href="#i-back"/></svg></button>
+      <h2>Opciones</h2>
+    </header>
+    <div class="scroll">
+      <div class="section-title">Música</div>
+      <div class="paper" id="music-card">
+        <label class="setting"><span class="txt"><span class="nm">Música durante la partida</span></span>
+          <span class="switch"><input type="checkbox" id="opt-music"><span></span></span></label>
+        <div class="seg" role="group" aria-label="Qué música suena">
+          <button data-src="builtin">Música incluida</button>
+          <button data-src="mine">Mis canciones</button>
+        </div>
+        <div class="vol"><svg><use href="#i-vol"/></svg><input type="range" id="opt-music-vol" min="0" max="100" aria-label="Volumen de la música"></div>
+      </div>
+
+      <div class="section-title">Mis canciones</div>
+      <div class="paper">
+        <ul class="list song-list" id="song-list"></ul>
+        <div class="empty" id="song-empty">Aún no hay canciones. Añade archivos de audio de tu teléfono (mp3, m4a, ogg, wav…) y sonarán mientras juegas.</div>
+        <label class="setting" id="shuffle-row"><span class="txt"><span class="nm">Orden aleatorio</span></span>
+          <span class="switch"><input type="checkbox" id="opt-shuffle"><span></span></span></label>
+      </div>
+      <div class="stack"><button class="btn secondary wide" id="btn-add-songs"><svg><use href="#i-plus"/></svg>Añadir canciones</button></div>
+
+      <div class="section-title">Efectos de sonido</div>
+      <div class="paper">
+        <label class="setting"><span class="txt"><span class="nm">Efectos de sonido</span><span class="sub">Al soltar, al juntar frutas y al terminar</span></span>
+          <span class="switch"><input type="checkbox" id="opt-sfx"><span></span></span></label>
+        <div class="vol"><svg><use href="#i-vol"/></svg><input type="range" id="opt-sfx-vol" min="0" max="100" aria-label="Volumen de los efectos"></div>
+      </div>
+      <p class="note">Los sonidos de cada fruta se cambian dentro de cada tema.</p>
+      <div class="stack"><button class="btn secondary wide" id="btn-goto-theme-sounds"><svg><use href="#i-sound"/></svg>Cambiar sonidos del tema</button></div>
+
+      <div class="section-title">Otros</div>
+      <div class="paper">
+        <label class="setting"><span class="txt"><span class="nm">Vibración</span></span>
+          <span class="switch"><input type="checkbox" id="opt-vibrate"><span></span></span></label>
+        <div class="setting"><span class="txt"><span class="nm">Récord</span><span class="sub" id="opt-best-sub">0 puntos</span></span>
+          <button class="btn small paper-btn" id="btn-reset-best">Poner a cero</button></div>
+      </div>
+      <div id="sub-section" hidden>
+        <div class="section-title">Sin anuncios</div>
+        <div class="paper legal-links" id="sub-card"></div>
+      </div>
+
+      <div class="section-title">Privacidad y legal</div>
+      <div class="paper legal-links">
+        <button class="setting link" id="btn-privacy-ads" hidden><svg class="lead"><use href="#i-shield"/></svg><span class="txt"><span class="nm">Privacidad y anuncios</span><span class="sub">Revisa o cambia tu consentimiento para los anuncios</span></span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="setting link" data-legal-doc="privacidad"><span class="txt"><span class="nm">Política de privacidad</span></span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="setting link" data-legal-doc="terminos"><span class="txt"><span class="nm">Términos de uso</span></span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="setting link" data-legal-doc="condiciones"><span class="txt"><span class="nm">Condiciones de la suscripción</span></span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="setting link" data-legal-doc="aviso-legal"><span class="txt"><span class="nm">Aviso legal</span></span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="setting link" data-legal-doc="licencias"><span class="txt"><span class="nm">Créditos y licencias</span></span><svg class="chev"><use href="#i-chev"/></svg></button>
+      </div>
+      <p class="credits">Frutas Fusión 1.4 · © 2026 Almack Ingeniería y Servicios, S.L. · contacto@almack.es<br>Tus fotos, sonidos y canciones se guardan solo en este dispositivo: no se envían a ningún sitio.</p>
+    </div>
+  </section>
+
+  <!-- Pausa -->
+  <div class="overlay" id="dlg-pause" hidden>
+    <div class="dialog paper" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+      <h3 id="pause-title">Pausa</h3>
+      <div class="now-playing" id="pause-np">
+        <svg width="22" height="22" style="color:var(--wood-dark)"><use href="#i-music"/></svg>
+        <div class="np">Suena<b id="pause-song">Música incluida</b></div>
+        <button class="btn small paper-btn" id="pause-next" aria-label="Siguiente canción"><svg><use href="#i-next"/></svg></button>
+      </div>
+      <div class="quick">
+        <button id="q-music"><svg><use href="#i-music"/></svg>Música</button>
+        <button id="q-sfx"><svg><use href="#i-sound"/></svg>Efectos</button>
+      </div>
+      <div class="btns">
+        <button class="btn primary" id="pause-resume"><svg><use href="#i-play"/></svg>Seguir jugando</button>
+        <button class="btn paper-btn" id="pause-restart"><svg><use href="#i-restart"/></svg>Empezar de nuevo</button>
+        <button class="btn paper-btn" id="pause-menu"><svg><use href="#i-home"/></svg>Salir al menú</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fin de partida -->
+  <div class="overlay" id="dlg-over" hidden>
+    <div class="dialog chalkboard over-board" role="dialog" aria-modal="true" aria-labelledby="over-title">
+      <h3 id="over-title">Se llenó el cajón</h3>
+      <div class="big-score" id="over-score">0</div>
+      <div class="rec" id="over-rec">Récord 0</div>
+      <div class="bestfruit" id="over-fruit"></div>
+      <div class="btns">
+        <button class="btn primary" id="over-again"><svg><use href="#i-restart"/></svg>Jugar otra vez</button>
+        <button class="btn secondary" id="over-menu"><svg><use href="#i-home"/></svg>Menú</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="layer"></div>
+
+  <input type="file" id="in-image" accept="image/*" hidden>
+  <input type="file" id="in-audio" accept="audio/*" hidden>
+  <input type="file" id="in-songs" accept="audio/*" multiple hidden>
+</div>
+
+<script src="js/matter.min.js"></script>
+<script src="js/fruits.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/ads.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

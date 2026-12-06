@@ -10,6 +10,7 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - `chispalandia/`: ficha de «Chispalandia» (`index.html`), sus estilos propios (`chispalandia.css`, todo con el prefijo `.chispa`), sus imágenes (`img/`) y sus páginas legales.
 - `jornada-fiscal/`: ficha de «Jornada Fiscal» (`index.html`), sus estilos propios (`jornada-fiscal.css`, todo bajo `.tema-jornada`), sus imágenes (`img/`) y sus páginas legales.
 - `tarjetero/`: ficha de «Tarjetero» (`index.html`), sus colores (`tarjetero.css`), sus imágenes (`img/`) y sus páginas legales.
+- `frutas-fusion/`: ficha de «Frutas Fusión» (`index.html`), sus estilos propios (`frutas.css`, todo bajo `.tema-frutas`), sus imágenes (`img/`), sus páginas legales y el juego para el navegador (`jugar/`).
 - `app-ads.txt`: verificación de AdMob, en la raíz. Vale para todas las apps de la misma cuenta de AdMob.
 - `apps/_plantilla/`: plantilla antigua de ficha de app + política de privacidad.
 - `assets/`: estilos (`css/estilos.css`) y logo (`img/logo.svg`).
@@ -64,6 +65,16 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Cuando la app esté publicada en Google Play (`es.almack.tarjetero`): en `tarjetero/index.html` borra el
   `<span class="proximamente">` y quita `hidden` del enlace de la insignia; cambia el estado de las tarjetas.
 - Faltan capturas de pantalla: cuando las haya, añadir una sección «Capturas» como la de `ajedrez/index.html`.
+
+## Frutas Fusión
+- Carpeta `frutas-fusion/`: ficha (`index.html`, estilos propios en `frutas.css` bajo `.tema-frutas`), imágenes (`img/`),
+  páginas legales y el juego para el navegador en `jugar/` (sin anuncios ni cookies; solo almacenamiento local).
+- Las rutas `frutas-fusion/privacidad.html`, `terminos.html`, `condiciones.html`, `aviso-legal.html` y `licencias.html` están dadas a la app,
+  a Google Play y a AdMob: **no cambiarlas de sitio**.
+- El texto legal (entre «TEXTO LEGAL» y «FIN DEL TEXTO LEGAL») y la carpeta `jugar/` los genera el proyecto de
+  Frutas Fusión (`python3 scripts/web.py RUTA_A_ESTA_WEB`): no editarlos aquí; se regeneran.
+- Cuando la app esté en Google Play (`com.frutasfusion.juego`): en `frutas-fusion/index.html` borra el
+  `<span class="proximamente">` y quita `hidden` del enlace de la insignia; cambia el estado de las tarjetas.
 
 ## Pendiente de confirmar
 - Correo de contacto: contacto@almack.es (comprobar que existe en Arsys).
