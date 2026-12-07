@@ -73,8 +73,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   a Google Play y a AdMob: **no cambiarlas de sitio**.
 - El texto legal (entre «TEXTO LEGAL» y «FIN DEL TEXTO LEGAL») y la carpeta `jugar/` los genera el proyecto de
   Frutas Fusión (`python3 scripts/web.py RUTA_A_ESTA_WEB`): no editarlos aquí; se regeneran.
-- Cuando la app esté en Google Play (`com.frutasfusion.juego`): en `frutas-fusion/index.html` borra el
-  `<span class="proximamente">` y quita `hidden` del enlace de la insignia; cambia el estado de las tarjetas.
+- Publicada en Google Play el 7 de diciembre de 2026 (`com.frutasfusion.juego`): la ficha muestra la insignia
+  oficial y las tarjetas dicen «En Google Play · También en el navegador».
 
 ## Pendiente de confirmar
 - Correo de contacto: contacto@almack.es (comprobar que existe en Arsys).
