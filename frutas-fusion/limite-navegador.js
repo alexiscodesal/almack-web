@@ -10,7 +10,7 @@
   'use strict';
   var LIMITE_MS = 5 * 60 * 1000;
   var CLAVE = 'ff.prueba';
-  var FICHA = '/frutas-fusion/';
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.frutasfusion.juego';
 
   function leer() {
     try { var v = JSON.parse(localStorage.getItem(CLAVE)); return v && typeof v.ms === 'number' ? v.ms : 0; }
@@ -62,9 +62,9 @@
       capa.setAttribute('aria-modal', 'true');
       capa.innerHTML =
         '<div class="caja"><h2>¡Se acabó la prueba!</h2>' +
-        '<p>En el navegador puedes jugar 5 minutos a Frutas Fusión. Para seguir jugando, descarga la app: ' +
-        'muy pronto en Google Play.</p>' +
-        '<a href="' + FICHA + '">Ver Frutas Fusión</a></div>';
+        '<p>En el navegador puedes jugar 5 minutos a Frutas Fusión. Para seguir jugando, ' +
+        'descarga la app gratis en Google Play.</p>' +
+        '<a href="' + PLAY + '" rel="noopener">Descargar en Google Play</a></div>';
       document.body.appendChild(capa);
     }
     // Pausa la partida, la guarda y para la música (lo mismo que al cambiar de pestaña).

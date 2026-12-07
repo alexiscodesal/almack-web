@@ -73,13 +73,11 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   a Google Play y a AdMob: **no cambiarlas de sitio**.
 - El texto legal (entre «TEXTO LEGAL» y «FIN DEL TEXTO LEGAL») y la carpeta `jugar/` los genera el proyecto de
   Frutas Fusión (`python3 scripts/web.py RUTA_A_ESTA_WEB`): no editarlos aquí; se regeneran.
-- Cuando la app esté en Google Play (`com.frutasfusion.juego`): en `frutas-fusion/index.html` borra el
-  `<span class="proximamente">` y quita `hidden` del enlace de la insignia; cambia el estado de las tarjetas.
-  Cambia también el texto y el enlace de la pantalla final en `frutas-fusion/limite-navegador.js` (ahora dice
-  «muy pronto en Google Play» y lleva a la ficha).
+- Publicada en Google Play el 7 de diciembre de 2026 (`com.frutasfusion.juego`): la ficha muestra la insignia
+  oficial y las tarjetas dicen «En Google Play · También en el navegador».
 - **Prueba de 5 minutos en el navegador:** `frutas-fusion/limite-navegador.js` (fuera de `jugar/` para que no se
   pierda al regenerar) cuenta el tiempo de partida y, a los 5 minutos, pausa el juego y muestra una pantalla que
-  invita a descargar la app. Guarda los minutos en `localStorage` (`ff.prueba`, listado en `cookies.html`).
+  invita a descargar la app en Google Play. Guarda los minutos en `localStorage` (`ff.prueba`, listado en `cookies.html`).
   Se engancha con **una línea** en `jugar/index.html`, justo después de `js/ui.js`:
   `<script src="../limite-navegador.js"></script>`. **Al regenerar `jugar/` con `scripts/web.py` esa línea se
   pierde:** hay que añadirla en la plantilla del proyecto del juego (o volver a ponerla aquí después de regenerar).
