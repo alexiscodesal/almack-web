@@ -10,6 +10,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - `chispalandia/`: ficha de «Chispalandia» (`index.html`), sus estilos propios (`chispalandia.css`, todo con el prefijo `.chispa`), sus imágenes (`img/`) y sus páginas legales.
 - `jornada-fiscal/`: ficha de «Jornada Fiscal» (`index.html`), sus estilos propios (`jornada-fiscal.css`, todo bajo `.tema-jornada`), sus imágenes (`img/`) y sus páginas legales.
 - `tarjetero/`: ficha de «Tarjetero» (`index.html`), sus colores (`tarjetero.css`), sus imágenes (`img/`) y sus páginas legales.
+- `trato-rural/`: ficha de «Trato Rural» (`index.html`), sus colores (`trato-rural.css`, clase `tema-trato` en el
+  `<body>`), sus imágenes (`img/`) y sus páginas legales.
 - `frutas-fusion/`: ficha de «Frutas Fusión» (`index.html`), sus estilos propios (`frutas.css`, todo bajo `.tema-frutas`), sus imágenes (`img/`), sus páginas legales y el juego para el navegador (`jugar/`).
 - `app-ads.txt`: verificación de AdMob, en la raíz. Vale para todas las apps de la misma cuenta de AdMob.
 - `apps/_plantilla/`: plantilla antigua de ficha de app + política de privacidad.
@@ -65,6 +67,20 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Cuando la app esté publicada en Google Play (`es.almack.tarjetero`): en `tarjetero/index.html` borra el
   `<span class="proximamente">` y quita `hidden` del enlace de la insignia; cambia el estado de las tarjetas.
 - Faltan capturas de pantalla: cuando las haya, añadir una sección «Capturas» como la de `ajedrez/index.html`.
+
+## Trato Rural
+- Compraventa de material de granja entre usuarios (app `es.almack.tratorural`, con servidor propio en
+  `https://tratorural.almack.es`, en Clouding). Sin anuncios publicitarios ni compras. Solo mayores de 18 años.
+- Las rutas `trato-rural/privacidad.html`, `terminos.html`, `aviso-legal.html`, `borrar-cuenta.html` y `licencias.html`
+  están dadas a la app, a Google Play (política de privacidad y URL para borrar la cuenta) y al servidor (que redirige
+  `/privacidad`, `/condiciones` y `/borrar-cuenta` aquí): **no cambiarlas de sitio**.
+- El texto legal (entre «TEXTO LEGAL» y «FIN DEL TEXTO LEGAL») lo genera el proyecto de Trato Rural (`legal/` +
+  `legal.py --web RUTA_A_ESTA_WEB`) y es el mismo que lleva la app en `android/app/src/main/assets/legal/`: no
+  editarlo aquí.
+- Las capturas de `img/` son de la app con datos de ejemplo (1080 × 1920 y su versión de 540 × 960, en WebP).
+- Cuando la app esté publicada en Google Play: en `trato-rural/index.html` borra el `<span class="proximamente">`
+  y quita `hidden` del enlace de la insignia. Cambia también «Próximamente en Google Play» en las dos tarjetas
+  (`aplicaciones/index.html` e `index.html`).
 
 ## Frutas Fusión
 - Carpeta `frutas-fusion/`: ficha (`index.html`, estilos propios en `frutas.css` bajo `.tema-frutas`), imágenes (`img/`),
