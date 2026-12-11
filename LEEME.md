@@ -80,6 +80,11 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Las capturas de `img/` son de la app con datos de ejemplo (1080 × 1920 y su versión de 540 × 960, en WebP).
 - Publicada en Google Play el 10 de diciembre de 2026 (`es.almack.tratorural`, solo España): la ficha muestra la
   insignia oficial y las tarjetas dicen «En Google Play».
+- App de iPhone (mismo paquete `es.almack.tratorural`) desde el 11 de diciembre de 2026: usa estas mismas páginas
+  legales. En App Store Connect, la política de privacidad es `https://almack.es/trato-rural/privacidad.html` y la
+  URL de soporte `https://almack.es/trato-rural/`. Los términos (punto 11) llevan el contrato de licencia estándar
+  de Apple. Cuando Apple apruebe la app, se añade la insignia oficial «Descargar en el App Store» junto a la de
+  Google Play.
 
 ## Frutas Fusión
 - Carpeta `frutas-fusion/`: ficha (`index.html`, estilos propios en `frutas.css` bajo `.tema-frutas`), imágenes (`img/`),
