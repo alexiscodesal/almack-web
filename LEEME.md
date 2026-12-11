@@ -78,9 +78,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   `legal.py --web RUTA_A_ESTA_WEB`) y es el mismo que lleva la app en `android/app/src/main/assets/legal/`: no
   editarlo aquí.
 - Las capturas de `img/` son de la app con datos de ejemplo (1080 × 1920 y su versión de 540 × 960, en WebP).
-- Cuando la app esté publicada en Google Play: en `trato-rural/index.html` borra el `<span class="proximamente">`
-  y quita `hidden` del enlace de la insignia. Cambia también «Próximamente en Google Play» en las dos tarjetas
-  (`aplicaciones/index.html` e `index.html`).
+- Publicada en Google Play el 10 de diciembre de 2026 (`es.almack.tratorural`, solo España): la ficha muestra la
+  insignia oficial y las tarjetas dicen «En Google Play».
 
 ## Frutas Fusión
 - Carpeta `frutas-fusion/`: ficha (`index.html`, estilos propios en `frutas.css` bajo `.tema-frutas`), imágenes (`img/`),
