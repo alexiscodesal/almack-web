@@ -312,3 +312,7 @@ p { margin: 0 0 1em; }
 .tarjeta-app .insignia-play { align-self: flex-start; position: relative; z-index: 1; line-height: 0; }
 .tarjeta-app .insignia-play img { height: 48px; width: auto; }
 .nota-marca { margin: 16px 0 0; font-size: .75rem; opacity: .75; }
+
+/* Insignia al final de la ficha y clasificación por edades */
+.descarga-final { margin-bottom: 32px; }
+.clasificacion { margin: 20px 0 0; font-weight: 600; }
