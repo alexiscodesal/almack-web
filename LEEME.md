@@ -73,8 +73,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   y `licencias.html` (más `apache-2.0.txt`, enlazado desde las licencias).
 - Esas rutas están dadas a la app y a Google Play: **no cambiarlas de sitio**. El texto legal (entre «TEXTO LEGAL» y
   «FIN DEL TEXTO LEGAL») es el mismo que lleva la app en `app/src/main/assets/legal/`: no editarlo aquí.
-- Cuando la app esté publicada en Google Play (`es.almack.tarjetero`): en `tarjetero/index.html` borra el
-  `<span class="proximamente">` y quita `hidden` del enlace de la insignia; pon la insignia en las tarjetas.
+- Publicada en Google Play el 7-dic-2026 (`es.almack.tarjetero`): insignia oficial en la ficha y en las tarjetas
+  de la portada y de Aplicaciones.
 - Faltan capturas de pantalla: cuando las haya, añadir una sección «Capturas» como la de `ajedrez/index.html`.
 
 ## Trato Rural
