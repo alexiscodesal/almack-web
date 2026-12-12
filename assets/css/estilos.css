@@ -315,3 +315,32 @@ p { margin: 0 0 1em; }
 /* Insignia al final de la ficha y clasificación por edades */
 .descarga-final { margin-bottom: 32px; }
 .clasificacion { margin: 20px 0 0; font-weight: 600; }
+
+/* Insignias de Google Play y App Store juntas en una tarjeta.
+   La de Google lleva margen transparente; la de Apple no, por eso es más baja. */
+.tarjeta-app .insignias { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; position: relative; z-index: 1; }
+.tarjeta-app .insignia-apple { line-height: 0; margin-left: 2px; }
+.tarjeta-app .insignia-apple img { height: 33px; width: auto; }
+
+/* Juegos agrupados en la portada («Ver juegos») */
+.juegos { margin-top: 20px; }
+.juegos > summary {
+  list-style: none; cursor: pointer; display: flex; align-items: center; gap: 16px;
+  background: var(--fondo); border: 1px solid var(--borde); border-radius: var(--radio); padding: 16px 20px;
+}
+.juegos > summary::-webkit-details-marker { display: none; }
+.juegos > summary::after {
+  content: ""; margin-left: auto; width: 10px; height: 10px; flex: none;
+  border-right: 2px solid var(--primario); border-bottom: 2px solid var(--primario);
+  transform: rotate(45deg); transition: transform .2s;
+}
+.juegos[open] > summary::after { transform: rotate(-135deg); }
+.juegos > summary:hover { border-color: color-mix(in srgb, var(--primario) 45%, var(--borde)); }
+.juegos > summary:focus-visible { outline: 2px solid var(--primario); outline-offset: 2px; }
+.juegos-iconos { display: flex; flex: none; }
+.juegos-iconos img { width: 40px; height: 40px; border-radius: 10px; border: 2px solid var(--superficie); }
+.juegos-iconos img + img { margin-left: -12px; }
+.juegos-texto { display: flex; flex-direction: column; line-height: 1.3; }
+.juegos-texto strong { color: var(--primario); font-size: 1.05rem; }
+.juegos-texto span { color: var(--texto-suave); font-size: .9rem; }
+.juegos > .rejilla { margin-top: 20px; }

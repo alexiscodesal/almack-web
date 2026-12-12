@@ -67,8 +67,9 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   Connect, la política de privacidad es `https://almack.es/jornada-fiscal/privacidad.html` y la URL de soporte
   `https://almack.es/jornada-fiscal/`. Las condiciones de uso y las licencias de la web describen todavía solo la app
   de Android. La ficha enlaza al App Store junto a la insignia de Google Play con el botón propio de la web (clase
-  `tienda`, icono de teléfono y el texto «App Store»): no es la insignia de Apple, cuyo archivo no está en este
-  repositorio. Las tarjetas de la portada y de Aplicaciones siguen solo con Google Play.
+  `tienda`, icono de teléfono y el texto «App Store»). La tarjeta de la portada lleva la insignia oficial de Apple «Consíguelo en el App Store»
+  (`assets/img/insignias/app-store-es.svg`, la de España) a la derecha de la de Google Play; la de Aplicaciones sigue
+  solo con Google Play.
 
 ## Tarjetero
 - Ficha en `tarjetero/` (`index.html`), sus colores (`tarjetero.css`, clase `tema-tarjetero` en el `<body>`), sus
