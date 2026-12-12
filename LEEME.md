@@ -100,6 +100,12 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   Frutas Fusión (`python3 scripts/web.py RUTA_A_ESTA_WEB`): no editarlos aquí; se regeneran.
 - Publicada en Google Play el 7 de diciembre de 2026 (`com.frutasfusion.juego`): la ficha muestra la insignia
   oficial y las tarjetas dicen «En Google Play · También en el navegador».
+- **Prueba de 5 minutos en el navegador:** `frutas-fusion/limite-navegador.js` (fuera de `jugar/` para que no se
+  pierda al regenerar) cuenta el tiempo de partida y, a los 5 minutos, pausa el juego y muestra una pantalla que
+  invita a descargar la app en Google Play. Guarda los minutos en `localStorage` (`ff.prueba`, listado en `cookies.html`).
+  Se engancha con **una línea** en `jugar/index.html`, justo después de `js/ui.js`:
+  `<script src="../limite-navegador.js"></script>`. **Al regenerar `jugar/` con `scripts/web.py` esa línea se
+  pierde:** hay que añadirla en la plantilla del proyecto del juego (o volver a ponerla aquí después de regenerar).
 
 ## Pendiente de confirmar
 - Correo de contacto: contacto@almack.es (comprobar que existe en Arsys).
