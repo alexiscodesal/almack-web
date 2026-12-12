@@ -75,7 +75,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   «FIN DEL TEXTO LEGAL») es el mismo que lleva la app en `app/src/main/assets/legal/`: no editarlo aquí.
 - Publicada en Google Play el 7-dic-2026 (`es.almack.tarjetero`): insignia oficial en la ficha y en las tarjetas
   de la portada y de Aplicaciones.
-- Faltan capturas de pantalla: cuando las haya, añadir una sección «Capturas» como la de `ajedrez/index.html`.
+- Capturas: las 5 de su ficha de Google Play (`img/captura-N.webp` de 1080 × 1920 y `img/captura-N-540.webp`),
+  réplicas de las pantallas de la app con tarjetas y datos inventados.
 
 ## Trato Rural
 - Compraventa de material de granja entre usuarios (app `es.almack.tratorural`, con servidor propio en
