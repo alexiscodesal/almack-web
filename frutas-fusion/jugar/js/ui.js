@@ -514,7 +514,7 @@
       </ul>
       ${under18 ? `<div class="sub-minor"><p>Si eres menor de edad, pide permiso a tu padre, madre o tutor antes de comprar.</p>
         <label>Pregunta para adultos: ¿cuánto es ${a} × ${b}?<input type="number" inputmode="numeric" data-gate aria-label="Respuesta"></label></div>` : ''}
-      <label class="waiver"><input type="checkbox" data-waiver><span>${esc(WAIVER).replace('pierdo mi derecho de desistimiento de 14 días', '<b>pierdo mi derecho de desistimiento de 14 días</b>')}</span></label>
+      <label class="waiver"><input type="checkbox" data-waiver><span>${esc(WAIVER)}</span></label>
       <div class="btns"><button class="btn primary" data-buy disabled>Pagar con Google Play</button><button class="btn paper-btn" data-x>Ahora no</button></div>
       <p class="fine"><a href="#" data-doc="condiciones">Condiciones de la suscripción</a> · <a href="#" data-doc="privacidad">Privacidad</a></p>
     </div>`);
