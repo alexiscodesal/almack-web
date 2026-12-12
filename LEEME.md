@@ -10,6 +10,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - `chispalandia/`: ficha de «Chispalandia» (`index.html`), sus estilos propios (`chispalandia.css`, todo con el prefijo `.chispa`), sus imágenes (`img/`) y sus páginas legales.
 - `jornada-fiscal/`: ficha de «Jornada Fiscal» (`index.html`), sus estilos propios (`jornada-fiscal.css`, todo bajo `.tema-jornada`), sus imágenes (`img/`) y sus páginas legales.
 - `tarjetero/`: ficha de «Tarjetero» (`index.html`), sus colores (`tarjetero.css`), sus imágenes (`img/`) y sus páginas legales.
+- `trato-rural/`: ficha de «Trato Rural» (`index.html`), sus colores (`trato-rural.css`, clase `tema-trato` en el
+  `<body>`), sus imágenes (`img/`) y sus páginas legales.
 - `frutas-fusion/`: ficha de «Frutas Fusión» (`index.html`), sus estilos propios (`frutas.css`, todo bajo `.tema-frutas`), sus imágenes (`img/`), sus páginas legales y el juego para el navegador (`jugar/`).
 - `app-ads.txt`: verificación de AdMob, en la raíz. Vale para todas las apps de la misma cuenta de AdMob.
 - `apps/_plantilla/`: plantilla antigua de ficha de app + política de privacidad.
@@ -52,9 +54,14 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Las capturas de `img/` son de la app con datos de ejemplo y un mapa dibujado; se pueden cambiar por capturas hechas
   en un móvil (1080 × 1920 y su versión de 540 × 960, en WebP, con los mismos nombres).
 - Usa la misma cuenta de AdMob que las otras apps: `app-ads.txt` no cambia.
-- Cuando la app esté publicada en Google Play: en `jornada-fiscal/index.html` borra el `<span class="proximamente">`
-  y quita `hidden` del enlace de la insignia oficial. Cambia también «Próximamente en Google Play» en las dos tarjetas
-  (`aplicaciones/index.html` e `index.html`).
+- Publicada en Google Play desde diciembre de 2026: la ficha enseña la insignia oficial y las dos tarjetas
+  (`aplicaciones/index.html` e `index.html`) dicen «En Google Play».
+- App de iPhone (mismo identificador `es.jornadafiscal.app`), en preparación desde el 12 de diciembre de 2026: usa
+  estas mismas páginas. La política de privacidad lleva un aviso al principio y el apartado 14 «Aplicación de iPhone»,
+  que también escribe `gen_web.js` (cuenta lo mismo que la política que lleva dentro la app de iPhone). En App Store
+  Connect, la política de privacidad es `https://almack.es/jornada-fiscal/privacidad.html` y la URL de soporte
+  `https://almack.es/jornada-fiscal/`. Las condiciones de uso y las licencias de la web describen todavía solo la app
+  de Android. Cuando Apple apruebe la app, se añade la insignia «Descargar en el App Store» junto a la de Google Play.
 
 ## Tarjetero
 - Ficha en `tarjetero/` (`index.html`), sus colores (`tarjetero.css`, clase `tema-tarjetero` en el `<body>`), sus
@@ -65,6 +72,24 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Cuando la app esté publicada en Google Play (`es.almack.tarjetero`): en `tarjetero/index.html` borra el
   `<span class="proximamente">` y quita `hidden` del enlace de la insignia; cambia el estado de las tarjetas.
 - Faltan capturas de pantalla: cuando las haya, añadir una sección «Capturas» como la de `ajedrez/index.html`.
+
+## Trato Rural
+- Compraventa de material de granja entre usuarios (app `es.almack.tratorural`, con servidor propio en
+  `https://tratorural.almack.es`, en Clouding). Sin anuncios publicitarios ni compras. Solo mayores de 18 años.
+- Las rutas `trato-rural/privacidad.html`, `terminos.html`, `aviso-legal.html`, `borrar-cuenta.html` y `licencias.html`
+  están dadas a la app, a Google Play (política de privacidad y URL para borrar la cuenta) y al servidor (que redirige
+  `/privacidad`, `/condiciones` y `/borrar-cuenta` aquí): **no cambiarlas de sitio**.
+- El texto legal (entre «TEXTO LEGAL» y «FIN DEL TEXTO LEGAL») lo genera el proyecto de Trato Rural (`legal/` +
+  `legal.py --web RUTA_A_ESTA_WEB`) y es el mismo que lleva la app en `android/app/src/main/assets/legal/`: no
+  editarlo aquí.
+- Las capturas de `img/` son de la app con datos de ejemplo (1080 × 1920 y su versión de 540 × 960, en WebP).
+- Publicada en Google Play el 10 de diciembre de 2026 (`es.almack.tratorural`, solo España): la ficha muestra la
+  insignia oficial y las tarjetas dicen «En Google Play».
+- App de iPhone (mismo paquete `es.almack.tratorural`) desde el 11 de diciembre de 2026: usa estas mismas páginas
+  legales. En App Store Connect, la política de privacidad es `https://almack.es/trato-rural/privacidad.html` y la
+  URL de soporte `https://almack.es/trato-rural/`. Los términos (punto 11) llevan el contrato de licencia estándar
+  de Apple. Cuando Apple apruebe la app, se añade la insignia oficial «Descargar en el App Store» junto a la de
+  Google Play.
 
 ## Frutas Fusión
 - Carpeta `frutas-fusion/`: ficha (`index.html`, estilos propios en `frutas.css` bajo `.tema-frutas`), imágenes (`img/`),
