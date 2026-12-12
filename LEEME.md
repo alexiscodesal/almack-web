@@ -54,9 +54,14 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - Las capturas de `img/` son de la app con datos de ejemplo y un mapa dibujado; se pueden cambiar por capturas hechas
   en un móvil (1080 × 1920 y su versión de 540 × 960, en WebP, con los mismos nombres).
 - Usa la misma cuenta de AdMob que las otras apps: `app-ads.txt` no cambia.
-- Cuando la app esté publicada en Google Play: en `jornada-fiscal/index.html` borra el `<span class="proximamente">`
-  y quita `hidden` del enlace de la insignia oficial. Cambia también «Próximamente en Google Play» en las dos tarjetas
-  (`aplicaciones/index.html` e `index.html`).
+- Publicada en Google Play desde diciembre de 2026: la ficha enseña la insignia oficial y las dos tarjetas
+  (`aplicaciones/index.html` e `index.html`) dicen «En Google Play».
+- App de iPhone (mismo identificador `es.jornadafiscal.app`), en preparación desde el 12 de diciembre de 2026: usa
+  estas mismas páginas. La política de privacidad lleva un aviso al principio y el apartado 14 «Aplicación de iPhone»,
+  que también escribe `gen_web.js` (cuenta lo mismo que la política que lleva dentro la app de iPhone). En App Store
+  Connect, la política de privacidad es `https://almack.es/jornada-fiscal/privacidad.html` y la URL de soporte
+  `https://almack.es/jornada-fiscal/`. Las condiciones de uso y las licencias de la web describen todavía solo la app
+  de Android. Cuando Apple apruebe la app, se añade la insignia «Descargar en el App Store» junto a la de Google Play.
 
 ## Tarjetero
 - Ficha en `tarjetero/` (`index.html`), sus colores (`tarjetero.css`, clase `tema-tarjetero` en el `<body>`), sus
