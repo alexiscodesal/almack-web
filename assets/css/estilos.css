@@ -307,3 +307,8 @@ p { margin: 0 0 1em; }
 @media (max-width: 520px) {
   .insignia-play img { height: 52px; }
 }
+
+/* Insignia de Google Play en las tarjetas y nota de marcas */
+.tarjeta-app .insignia-play { align-self: flex-start; position: relative; z-index: 1; line-height: 0; }
+.tarjeta-app .insignia-play img { height: 48px; width: auto; }
+.nota-marca { margin: 16px 0 0; font-size: .75rem; opacity: .75; }
