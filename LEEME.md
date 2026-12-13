@@ -12,6 +12,8 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - `tarjetero/`: ficha de «Tarjetero» (`index.html`), sus colores (`tarjetero.css`), sus imágenes (`img/`) y sus páginas legales.
 - `trato-rural/`: ficha de «Trato Rural» (`index.html`), sus colores (`trato-rural.css`, clase `tema-trato` en el
   `<body>`), sus imágenes (`img/`) y sus páginas legales.
+- `ficha-viajero/`: ficha de «Ficha Viajero» (`index.html`), sus colores (`ficha-viajero.css`, clase `tema-ficha` en el
+  `<body>`), sus imágenes (`img/`) y sus páginas legales.
 - `frutas-fusion/`: ficha de «Frutas Fusión» (`index.html`), sus estilos propios (`frutas.css`, todo bajo `.tema-frutas`), sus imágenes (`img/`), sus páginas legales y el juego para el navegador (`jugar/`).
 - `app-ads.txt`: verificación de AdMob, en la raíz. Vale para todas las apps de la misma cuenta de AdMob.
 - `apps/_plantilla/`: plantilla antigua de ficha de app + política de privacidad.
@@ -98,6 +100,22 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
   URL de soporte `https://almack.es/trato-rural/`. Los términos (punto 11) llevan el contrato de licencia estándar
   de Apple. Cuando Apple apruebe la app, se añade la insignia oficial «Descargar en el App Store» junto a la de
   Google Play.
+
+## Ficha Viajero
+- Registro de viajeros para alojamientos (Real Decreto 933/2021): app `es.almack.fichaviajero`, sin acceso a Internet
+  ni anuncios; suscripción anual de 39,99 € con 7 días gratis (Google Play). Solo mayores de 18 años (uso profesional).
+- Las rutas `ficha-viajero/privacidad.html`, `terminos.html`, `condiciones.html`, `aviso-legal.html` y `licencias.html`
+  (más los textos completos de las licencias: `apache-2.0.txt`, `lgpl-3.0.txt`, `lgpl-2.1.txt`, `gpl-3.0.txt` y
+  `unicode-license.txt`) están dadas a la app y a Google Play: **no cambiarlas de sitio**. La política de privacidad
+  para Play Console es `https://almack.es/ficha-viajero/privacidad.html`.
+- El texto legal (entre «TEXTO LEGAL» y «FIN DEL TEXTO LEGAL») y los `.txt` los genera el proyecto de la app
+  (`python3 herramientas/legal.py --raiz . --web RUTA_A_ESTA_WEB`) y son los mismos que lleva la app en
+  `app/src/main/assets/legal/`: no editarlos aquí.
+- Las capturas de `img/` reproducen las pantallas de la app con datos ficticios (las de lectura no admiten capturas
+  reales); se pueden cambiar por capturas hechas en un móvil (1080 × 1920 y 540 × 960, en WebP, con los mismos nombres).
+- Cuando la app esté publicada en Google Play: en `ficha-viajero/index.html` borra el `<span class="proximamente">`
+  y quita `hidden` del enlace de la insignia oficial; en las tarjetas de la portada y de Aplicaciones, añade la insignia
+  (ver «Regla de Google Play»).
 
 ## Frutas Fusión
 - Carpeta `frutas-fusion/`: ficha (`index.html`, estilos propios en `frutas.css` bajo `.tema-frutas`), imágenes (`img/`),
