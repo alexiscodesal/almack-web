@@ -1,0 +1,26 @@
+/* Ficha Viajero en almack.es: los colores de la app (azul, verde de verificación y crema de la
+   ilustración) para los bloques comunes de las fichas. El resto lo pone /assets/css/estilos.css */
+.tema-ficha {
+  --musgo: #1f4e79;    /* azul de la app */
+  --bellota: #163a5c;  /* azul oscuro */
+  --hoja: #2e7d5b;     /* verde de la marca de verificación */
+  --primario: #1f4e79; --primario-oscuro: #163a5c; --acento: #2e7d5b;
+}
+@media (prefers-color-scheme: dark) {
+  .tema-ficha { --primario: #8fb7de; --primario-oscuro: #b5d0ea; }
+}
+.tema-ficha .boton-primario, .tema-ficha .boton-primario:hover { color: #fff; }
+.tema-ficha .app-portada::after {
+  background: linear-gradient(90deg, rgba(14,36,58,.94) 0%, rgba(18,46,74,.78) 45%, rgba(18,46,74,.10) 85%);
+}
+.tema-ficha .lista-check li::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+}
+.tema-ficha .estado { background: color-mix(in srgb, var(--hoja) 20%, transparent); color: var(--bellota); }
+.ficha-pasos { counter-reset: paso; list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.ficha-pasos li { counter-increment: paso; position: relative; padding-left: 46px; }
+.ficha-pasos li::before {
+  content: counter(paso); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--primario); color: #fff; font-weight: 700;
+}
+.ficha-aviso { border-left: 4px solid var(--hoja); padding: 10px 14px; background: color-mix(in srgb, var(--hoja) 10%, transparent); }

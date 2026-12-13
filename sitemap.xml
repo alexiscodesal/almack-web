@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://almack.es/ficha-viajero/</loc></url>
+  <url><loc>https://almack.es/ficha-viajero/privacidad.html</loc></url>
+  <url><loc>https://almack.es/ficha-viajero/terminos.html</loc></url>
+  <url><loc>https://almack.es/ficha-viajero/condiciones.html</loc></url>
+  <url><loc>https://almack.es/ficha-viajero/aviso-legal.html</loc></url>
+  <url><loc>https://almack.es/ficha-viajero/licencias.html</loc></url>
   <url><loc>https://almack.es/trato-rural/</loc></url>
   <url><loc>https://almack.es/trato-rural/privacidad.html</loc></url>
   <url><loc>https://almack.es/trato-rural/terminos.html</loc></url>
