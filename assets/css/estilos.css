@@ -322,6 +322,14 @@ p { margin: 0 0 1em; }
 .tarjeta-app .insignia-apple { line-height: 0; margin-left: 2px; }
 .tarjeta-app .insignia-apple img { height: 33px; width: auto; }
 
+/* Insignia del App Store en la cabecera de una ficha, junto a la de Google Play
+   (la de Google lleva margen transparente; la de Apple no, por eso es más baja). */
+.descarga .insignia-apple { line-height: 0; }
+.descarga .insignia-apple img { height: 42px; width: auto; }
+@media (max-width: 520px) {
+  .descarga .insignia-apple img { height: 40px; }
+}
+
 /* Juegos agrupados en la portada («Ver juegos») */
 .juegos { margin-top: 20px; }
 .juegos > summary {

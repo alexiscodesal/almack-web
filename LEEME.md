@@ -98,8 +98,9 @@ Web estática (HTML + CSS), sin base de datos ni cookies. Publicada con GitHub P
 - App de iPhone (mismo paquete `es.almack.tratorural`) desde el 11 de diciembre de 2026: usa estas mismas páginas
   legales. En App Store Connect, la política de privacidad es `https://almack.es/trato-rural/privacidad.html` y la
   URL de soporte `https://almack.es/trato-rural/`. Los términos (punto 11) llevan el contrato de licencia estándar
-  de Apple. Cuando Apple apruebe la app, se añade la insignia oficial «Descargar en el App Store» junto a la de
-  Google Play.
+  de Apple. Publicada en el App Store el 12 de diciembre de 2026 (solo España, iOS 16.4 o superior):
+  https://apps.apple.com/es/app/trato-rural-compraventa-campo/id6846174452. La ficha y las dos tarjetas muestran la
+  insignia oficial del App Store (`assets/img/insignias/app-store-es.svg`) junto a la de Google Play.
 
 ## Ficha Viajero
 - Registro de viajeros para alojamientos (Real Decreto 933/2021): app `es.almack.fichaviajero`, sin acceso a Internet
