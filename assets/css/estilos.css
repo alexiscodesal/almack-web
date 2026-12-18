@@ -11,6 +11,7 @@
   --primario: #1d3fbf;
   --primario-oscuro: #142d8a;
   --acento: #10b39b;
+  --marca: #043873;
   --sombra: 0 10px 30px rgba(20, 33, 61, .08);
   --radio: 16px;
   --ancho: 1120px;
@@ -26,6 +27,7 @@
     --primario: #6d8cff;
     --primario-oscuro: #8ea6ff;
     --acento: #2fd6bc;
+    --marca: #e8ecf6;
     --sombra: 0 10px 30px rgba(0, 0, 0, .35);
   }
 }
@@ -62,8 +64,11 @@ p { margin: 0 0 1em; }
   border-bottom: 1px solid var(--borde);
 }
 .cabecera .contenedor { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
-.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--texto); font-weight: 700; font-size: 1.2rem; }
-.marca img { width: 34px; height: 34px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--marca); }
+.marca:hover { color: var(--marca); }
+.marca img { width: 36px; height: 36px; }
+.marca-texto { display: flex; flex-direction: column; line-height: 1; font-weight: 800; font-size: 1.25rem; letter-spacing: .03em; text-transform: uppercase; }
+.marca-texto small { margin-top: 3px; font-weight: 500; font-size: .66rem; letter-spacing: .01em; text-transform: none; }
 .menu { display: flex; gap: 4px 20px; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
 .menu a { color: var(--texto-suave); text-decoration: none; font-weight: 500; font-size: .95rem; }
 .menu a:hover { color: var(--primario); }
